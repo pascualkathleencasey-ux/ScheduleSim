@@ -15,10 +15,10 @@ final class AppInfo {
 
     /** { member name, assigned algorithm, coordination role } */
     static final String[][] MEMBERS = {
-        {"Member 1 (replace)", "Shortest Remaining Time First (SRTF)", "Leader"},
-        {"Member 2 (replace)", "Round Robin (RR)", "Documentation Lead"},
-        {"Member 3 (replace)", "SCAN", "Video Lead"},
-        {"Member 4 (replace)", "C-LOOK", "Testing Lead"},
+        {"Kathleen Casey Pascual", "Shortest Remaining Time First (SRTF)", "Leader"},
+        {"Samantha Nicole Arca", "Round Robin (RR)", "Documentation Lead"},
+        {"Enzo Pekson", "SCAN", "Video Lead"},
+        {"Elijah Gabriel Manzano", "C-LOOK", "Testing Lead"},
     };
 
     private AppInfo() { }
