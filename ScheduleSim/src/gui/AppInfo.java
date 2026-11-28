@@ -10,8 +10,8 @@ final class AppInfo {
     static final String TERM = "1st Semester, AY 2026-2027";
     static final String FACILITATOR = "Asst. Prof. Bernard G. Sanidad, DIT, DBA";
 
-    static final String GROUP_NO = "__";
-    static final String SECTION = "______";
+    static final String GROUP_NO = "QuadCore";
+    static final String SECTION = "3ITA";
 
     /** { member name, assigned algorithm, coordination role } */
     static final String[][] MEMBERS = {
