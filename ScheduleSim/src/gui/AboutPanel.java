@@ -27,7 +27,7 @@ class AboutPanel extends JPanel {
         body.add(line(AppInfo.COURSE, Font.PLAIN, 14f));
         body.add(line(AppInfo.TERM, Font.PLAIN, 14f));
         body.add(Box.createVerticalStrut(10));
-        body.add(line("Section: " + AppInfo.SECTION + "      Group No.: " + AppInfo.GROUP_NO,
+        body.add(line("Section: " + AppInfo.SECTION + "      Group Name: " + AppInfo.GROUP_NO,
                 Font.BOLD, 15f));
         body.add(Box.createVerticalStrut(12));
 
