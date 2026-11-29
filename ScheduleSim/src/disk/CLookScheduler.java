@@ -4,21 +4,6 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-/**
- * C-LOOK (circular LOOK).
- *
- * Owner: ____________________ (replace with the member's name)
- *
- * How it works: the head moves in the initial direction serving requests only
- * up to the LAST PENDING REQUEST (it does not go to the disk end). It then
- * jumps straight to the farthest pending request on the other side and keeps
- * moving in the same direction.
- *
- * Conventions (project sheet 4.3):
- *  - The return jump is counted in total head movement and shown in the path.
- *  - Duplicate requests are served one after another (0 movement).
- *  - A request exactly at the head position is served first, with 0 movement.
- */
 public class CLookScheduler implements DiskScheduler {
 
     @Override
