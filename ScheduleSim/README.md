@@ -7,7 +7,7 @@ ICS26012 - Operating Systems (UST). One Java program with a Swing GUI.
 | CPU scheduling | Shortest Remaining Time First (SRTF, preemptive), Round Robin (RR) |
 | Disk scheduling | C-LOOK, SCAN |
 
-Group No.: __   Section: ______   Repo: <paste repo link here>
+Group : QuadCore  Section: 3-ITA   Repo: https://github.com/pascualkathleencasey-ux/ScheduleSim
 
 ## Requirements
 - Java 8 or newer (JDK or JRE). Standard library only; no internet or database.
