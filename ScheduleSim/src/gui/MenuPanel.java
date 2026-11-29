@@ -49,6 +49,7 @@ class MenuPanel extends JPanel {
         JPanel bottom = new JPanel(new GridLayout(1, 2, 10, 0));
         bottom.add(algorithmButton("About", MainFrame.CARD_ABOUT, navigator));
         JButton exit = new JButton("Exit");
+        exit.setForeground(java.awt.Color.RED);
         exit.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
