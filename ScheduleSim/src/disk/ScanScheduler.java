@@ -4,21 +4,6 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-/**
- * SCAN (elevator algorithm).
- *
- * Owner: ____________________ (replace with the member's name)
- *
- * How it works: the head moves in the initial direction serving every request
- * on the way, travels to the PHYSICAL END of the disk (cylinder N-1 going up,
- * 0 going down), then reverses and serves the remaining requests.
- *
- * Conventions (project sheet 4.3):
- *  - Cylinders run from 0 to N-1.
- *  - Head movement = sum of absolute differences between successive positions.
- *  - Duplicate requests are served one after another (0 movement).
- *  - A request exactly at the head position is served first, with 0 movement.
- */
 public class ScanScheduler implements DiskScheduler {
 
     @Override
